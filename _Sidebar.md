@@ -4,7 +4,7 @@
 * [版权声明](https://github.com/kajweb/wqxuetang_downloader/wiki/版权声明)
 
 ## 安装方法
-* [安装方法](https://github.com/kajweb/wqxuetang_downloader/wiki/安装)
+* [安装方法](https://github.com/kajweb/wqxuetang_downloader/wiki/安装方法)
 
 ## 使用方法
 * [一本书下载](https://github.com/kajweb/wqxuetang_downloader/wiki/一本书下载)

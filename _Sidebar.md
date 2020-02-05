@@ -1,5 +1,7 @@
 ## Getting Started
 * [欢迎](https://github.com/kajweb/wqxuetang_downloader/wiki)
+* [免责声明](https://github.com/kajweb/wqxuetang_downloader/wiki/免责声明)
+* [版权声明](https://github.com/kajweb/wqxuetang_downloader/wiki/版权声明)
 
 ## 安装方法
 * [安装方法](https://github.com/kajweb/wqxuetang_downloader/wiki/安装)
@@ -10,3 +12,7 @@
 
 ## 更新与补丁
 * [更新与补丁](https://github.com/kajweb/wqxuetang_downloader/wiki/更新与补丁)
+
+## 其他记录
+* [爬虫学习](https://github.com/kajweb/wqxuetang_downloader/wiki/爬虫学习)
+* [其他渠道](https://github.com/kajweb/wqxuetang_downloader/wiki/其他渠道)

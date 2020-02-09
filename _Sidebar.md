@@ -1,6 +1,6 @@
 ## Getting Started
 * [欢迎](https://github.com/kajweb/wqxuetang_downloader/wiki)
-* [爬取声明](https://github.com/kajweb/wqxuetang_downloader/爬取声明)
+* [爬取声明](https://github.com/kajweb/wqxuetang_downloader/wiki/爬取声明)
 * [免责声明](https://github.com/kajweb/wqxuetang_downloader/wiki/免责声明)
 * [版权声明](https://github.com/kajweb/wqxuetang_downloader/wiki/版权声明)
 
